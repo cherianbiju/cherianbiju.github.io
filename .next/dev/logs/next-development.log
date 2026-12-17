@@ -1,68 +1,69 @@
-{"timestamp":"00:00:02.613","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:17.476","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:05:16.134","source":"Server","level":"LOG","message":"✓ Compiled in 82ms"}
-{"timestamp":"00:05:33.254","source":"Server","level":"LOG","message":"✓ Compiled in 21ms"}
-{"timestamp":"00:05:56.133","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:09:44.209","source":"Server","level":"LOG","message":"✓ Compiled in 307ms"}
-{"timestamp":"00:12:00.310","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:13:48.562","source":"Server","level":"LOG","message":"✓ Compiled in 49ms"}
-{"timestamp":"00:15:33.939","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:16:35.658","source":"Server","level":"LOG","message":"✓ Compiled in 36ms"}
-{"timestamp":"00:16:54.138","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:19:19.939","source":"Server","level":"LOG","message":"✓ Compiled in 77ms"}
-{"timestamp":"00:19:34.908","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:19:39.572","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:19:46.361","source":"Server","level":"LOG","message":"✓ Compiled in 34ms"}
-{"timestamp":"00:20:02.067","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:22:53.685","source":"Server","level":"LOG","message":"✓ Compiled in 18ms"}
-{"timestamp":"00:23:43.016","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
-{"timestamp":"00:23:59.597","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:25:13.336","source":"Server","level":"LOG","message":"✓ Compiled in 59ms"}
-{"timestamp":"00:25:40.554","source":"Server","level":"LOG","message":"✓ Compiled in 37ms"}
-{"timestamp":"00:25:48.115","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:27:39.049","source":"Server","level":"LOG","message":"✓ Compiled in 34ms"}
-{"timestamp":"00:27:53.635","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:28:43.037","source":"Server","level":"LOG","message":"✓ Compiled in 58ms"}
-{"timestamp":"00:28:51.073","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:31:37.375","source":"Server","level":"LOG","message":"✓ Compiled in 72ms"}
-{"timestamp":"00:32:29.356","source":"Server","level":"LOG","message":"✓ Compiled in 40ms"}
-{"timestamp":"00:33:50.801","source":"Server","level":"LOG","message":"✓ Compiled in 24ms"}
-{"timestamp":"00:34:36.228","source":"Server","level":"LOG","message":"✓ Compiled in 33ms"}
-{"timestamp":"00:36:02.197","source":"Server","level":"LOG","message":"✓ Compiled in 39ms"}
-{"timestamp":"00:38:28.115","source":"Server","level":"LOG","message":"✓ Compiled in 86ms"}
-{"timestamp":"00:39:15.049","source":"Server","level":"LOG","message":"✓ Compiled in 57ms"}
-{"timestamp":"00:39:29.351","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:41:43.859","source":"Server","level":"LOG","message":"✓ Compiled in 51ms"}
-{"timestamp":"00:42:03.038","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:43:40.069","source":"Server","level":"LOG","message":"✓ Compiled in 160ms"}
-{"timestamp":"00:43:51.081","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:44:52.171","source":"Server","level":"LOG","message":"✓ Compiled in 107ms"}
-{"timestamp":"00:47:01.768","source":"Server","level":"LOG","message":"✓ Compiled in 33ms"}
-{"timestamp":"00:51:13.683","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:51:26.769","source":"Server","level":"LOG","message":"✓ Compiled in 171ms"}
-{"timestamp":"00:51:27.809","source":"Server","level":"LOG","message":"✓ Compiled in 45ms"}
-{"timestamp":"00:51:33.871","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:54:15.518","source":"Server","level":"LOG","message":"✓ Compiled in 52ms"}
-{"timestamp":"00:54:28.566","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:55:32.794","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:55:58.146","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:08:19.997","source":"Server","level":"LOG","message":"✓ Compiled in 171ms"}
-{"timestamp":"01:09:43.990","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:11:50.956","source":"Server","level":"LOG","message":"✓ Compiled in 461ms"}
-{"timestamp":"01:14:29.722","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:16:11.234","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
-{"timestamp":"01:17:28.416","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:18:28.349","source":"Server","level":"LOG","message":"✓ Compiled in 49ms"}
-{"timestamp":"01:27:51.453","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:28:13.815","source":"Server","level":"LOG","message":"✓ Compiled in 61ms"}
-{"timestamp":"01:29:41.010","source":"Server","level":"LOG","message":"✓ Compiled in 102ms"}
-{"timestamp":"01:31:55.185","source":"Server","level":"LOG","message":"✓ Compiled in 61ms"}
-{"timestamp":"01:34:25.963","source":"Server","level":"LOG","message":"✓ Compiled in 97ms"}
-{"timestamp":"01:34:40.682","source":"Server","level":"LOG","message":"✓ Compiled in 39ms"}
-{"timestamp":"01:35:48.755","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:35:59.305","source":"Server","level":"LOG","message":"✓ Compiled in 88ms"}
-{"timestamp":"01:37:56.926","source":"Server","level":"LOG","message":"✓ Compiled in 31ms"}
-{"timestamp":"01:38:23.033","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:39:27.953","source":"Server","level":"LOG","message":"✓ Compiled in 65ms"}
-{"timestamp":"01:40:27.288","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"01:47:23.204","source":"Server","level":"LOG","message":"✓ Compiled in 481ms"}
+{"timestamp":"00:00:03.003","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:41.843","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:12.000","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:04:48.447","source":"Server","level":"LOG","message":"✓ Compiled in 30ms"}
+{"timestamp":"00:04:48.565","source":"Server","level":"LOG","message":"✓ Compiled in 55ms"}
+{"timestamp":"00:07:55.889","source":"Server","level":"LOG","message":"✓ Compiled in 213ms"}
+{"timestamp":"00:11:57.803","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:12:15.176","source":"Server","level":"LOG","message":"✓ Compiled in 27ms"}
+{"timestamp":"00:12:30.699","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
+{"timestamp":"00:15:17.380","source":"Server","level":"LOG","message":"✓ Compiled in 53ms"}
+{"timestamp":"00:15:17.788","source":"Server","level":"ERROR","message":"⨯ ReferenceError: skillHues is not defined"}
+{"timestamp":"00:15:17.897","source":"Server","level":"ERROR","message":"⨯ ReferenceError: skillHues is not defined"}
+{"timestamp":"00:15:18.231","source":"Browser","level":"ERROR","message":"Uncaught ReferenceError: skillHues is not defined\n    at eval (components/about/about-section.tsx:67:131)\n    at Array.map (<anonymous>:1:18)\n    at AboutSection (components/about/about-section.tsx:66:25)\n  65 |               <ul className=\"about-skills\">\n  66 |                 {skills.map((skill, index) => (\n> 67 |                   <li className=\"about-skill\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \"--skill-hue\": skillHues[index] } as CSSProperties}>\n     |                                                                                                                                   ^\n  68 |                     <SkillIcon logo={skill.logo} />\n  69 |                     <span className=\"sr-only\">{skill.name}</span>\n  70 |                   </li>"}
+{"timestamp":"00:15:18.233","source":"Server","level":"ERROR","message":"[browser] \"Uncaught ReferenceError: skillHues is not defined\\n    at eval (components/about/about-section.tsx:67:131)\\n    at Array.map (<anonymous>:1:18)\\n    at AboutSection (components/about/about-section.tsx:66:25)\\n  65 |               <ul className=\\\"about-skills\\\">\\n  66 |                 {skills.map((skill, index) => (\\n> 67 |                   <li className=\\\"about-skill\\\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \\\"--skill-hue\\\": skillHues[index] } as CSSProperties}>\\n     |                                                                                                                                   ^\\n  68 |                     <SkillIcon logo={skill.logo} />\\n  69 |                     <span className=\\\"sr-only\\\">{skill.name}</span>\\n  70 |                   </li>\""}
+{"timestamp":"00:15:26.979","source":"Browser","level":"ERROR","message":"Uncaught ReferenceError: skillHues is not defined\n    at eval (components/about/about-section.tsx:67:131)\n    at Array.map (<anonymous>:1:18)\n    at AboutSection (components/about/about-section.tsx:66:25)\n  65 |               <ul className=\"about-skills\">\n  66 |                 {skills.map((skill, index) => (\n> 67 |                   <li className=\"about-skill\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \"--skill-hue\": skillHues[index] } as CSSProperties}>\n     |                                                                                                                                   ^\n  68 |                     <SkillIcon logo={skill.logo} />\n  69 |                     <span className=\"sr-only\">{skill.name}</span>\n  70 |                   </li>"}
+{"timestamp":"00:15:26.981","source":"Server","level":"ERROR","message":"[browser] \"Uncaught ReferenceError: skillHues is not defined\\n    at eval (components/about/about-section.tsx:67:131)\\n    at Array.map (<anonymous>:1:18)\\n    at AboutSection (components/about/about-section.tsx:66:25)\\n  65 |               <ul className=\\\"about-skills\\\">\\n  66 |                 {skills.map((skill, index) => (\\n> 67 |                   <li className=\\\"about-skill\\\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \\\"--skill-hue\\\": skillHues[index] } as CSSProperties}>\\n     |                                                                                                                                   ^\\n  68 |                     <SkillIcon logo={skill.logo} />\\n  69 |                     <span className=\\\"sr-only\\\">{skill.name}</span>\\n  70 |                   </li>\""}
+{"timestamp":"00:17:32.719","source":"Server","level":"ERROR","message":"⨯ ReferenceError: skillHues is not defined"}
+{"timestamp":"00:17:33.232","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:17:33.396","source":"Browser","level":"ERROR","message":"Uncaught ReferenceError: skillHues is not defined\n    at eval (components/about/about-section.tsx:67:131)\n    at Array.map (<anonymous>:1:18)\n    at AboutSection (components/about/about-section.tsx:66:25)\n  65 |               <ul className=\"about-skills\">\n  66 |                 {skills.map((skill, index) => (\n> 67 |                   <li className=\"about-skill\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \"--skill-hue\": skillHues[index] } as CSSProperties}>\n     |                                                                                                                                   ^\n  68 |                     <SkillIcon logo={skill.logo} />\n  69 |                     <span className=\"sr-only\">{skill.name}</span>\n  70 |                   </li>"}
+{"timestamp":"00:17:33.398","source":"Server","level":"ERROR","message":"[browser] \"Uncaught ReferenceError: skillHues is not defined\\n    at eval (components/about/about-section.tsx:67:131)\\n    at Array.map (<anonymous>:1:18)\\n    at AboutSection (components/about/about-section.tsx:66:25)\\n  65 |               <ul className=\\\"about-skills\\\">\\n  66 |                 {skills.map((skill, index) => (\\n> 67 |                   <li className=\\\"about-skill\\\" key={skill.name} aria-label={skill.name} title={skill.name} style={{ \\\"--skill-hue\\\": skillHues[index] } as CSSProperties}>\\n     |                                                                                                                                   ^\\n  68 |                     <SkillIcon logo={skill.logo} />\\n  69 |                     <span className=\\\"sr-only\\\">{skill.name}</span>\\n  70 |                   </li>\""}
+{"timestamp":"00:18:09.612","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:18:09.632","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:18:09.643","source":"Server","level":"LOG","message":"✓ Compiled in 67ms"}
+{"timestamp":"00:18:10.705","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:18:11.118","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:20:13.322","source":"Server","level":"LOG","message":"✓ Compiled in 46ms"}
+{"timestamp":"00:21:37.618","source":"Server","level":"LOG","message":"✓ Compiled in 26ms"}
+{"timestamp":"00:24:27.915","source":"Server","level":"LOG","message":"✓ Compiled in 140ms"}
+{"timestamp":"00:25:54.614","source":"Server","level":"LOG","message":"✓ Compiled in 35ms"}
+{"timestamp":"00:28:03.424","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:29:15.958","source":"Server","level":"LOG","message":"✓ Compiled in 122ms"}
+{"timestamp":"00:33:05.236","source":"Server","level":"LOG","message":"✓ Compiled in 180ms"}
+{"timestamp":"00:35:15.478","source":"Server","level":"LOG","message":"✓ Compiled in 86ms"}
+{"timestamp":"00:35:26.868","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:36:35.076","source":"Server","level":"LOG","message":"✓ Compiled in 70ms"}
+{"timestamp":"00:38:37.477","source":"Server","level":"LOG","message":"✓ Compiled in 61ms"}
+{"timestamp":"00:39:35.159","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:39:37.219","source":"Server","level":"LOG","message":"✓ Compiled in 59ms"}
+{"timestamp":"00:39:45.349","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:39:45.744","source":"Browser","level":"WARN","message":"Image with src \"/images/cherian-about-color.jpg\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:39:45.885","source":"Server","level":"WARN","message":"[browser] \"Image with src \\\"/images/cherian-about-color.jpg\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\""}
+{"timestamp":"00:40:48.595","source":"Server","level":"LOG","message":"✓ Compiled in 54ms"}
+{"timestamp":"00:40:56.522","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:41:44.767","source":"Server","level":"LOG","message":"✓ Compiled in 39ms"}
+{"timestamp":"00:42:12.639","source":"Server","level":"LOG","message":"✓ Compiled in 42ms"}
+{"timestamp":"00:42:41.920","source":"Server","level":"LOG","message":"✓ Compiled in 52ms"}
+{"timestamp":"00:43:27.134","source":"Server","level":"LOG","message":"✓ Compiled in 37ms"}
+{"timestamp":"00:44:36.659","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
+{"timestamp":"00:44:50.853","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:45:57.107","source":"Server","level":"LOG","message":"✓ Compiled in 54ms"}
+{"timestamp":"00:46:16.367","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:48:32.096","source":"Server","level":"LOG","message":"✓ Compiled in 61ms"}
+{"timestamp":"00:49:47.427","source":"Server","level":"LOG","message":"✓ Compiled in 63ms"}
+{"timestamp":"00:52:07.113","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:52:21.471","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:53:08.936","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:53:13.246","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:55:55.601","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:57:56.910","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:58:34.307","source":"Server","level":"LOG","message":"✓ Compiled in 772ms"}
+{"timestamp":"00:58:52.235","source":"Server","level":"LOG","message":"✓ Compiled in 59ms"}
+{"timestamp":"00:59:33.546","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"01:00:32.825","source":"Server","level":"LOG","message":"✓ Compiled in 80ms"}
+{"timestamp":"01:01:44.719","source":"Server","level":"LOG","message":"✓ Compiled in 53ms"}
+{"timestamp":"01:01:55.861","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"01:09:16.348","source":"Server","level":"LOG","message":"✓ Compiled in 526ms"}
+{"timestamp":"01:10:42.795","source":"Server","level":"LOG","message":"✓ Compiled in 141ms"}
+{"timestamp":"01:11:13.991","source":"Server","level":"LOG","message":"✓ Compiled in 44ms"}
+{"timestamp":"01:11:47.525","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}

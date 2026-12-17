@@ -770,3 +770,835 @@ body,
 .site-nav .nav-home .brand-mark {
   color: #fff !important;
 }
+
+/* Contact cards follow the colorful social-card reference. */
+.footer-contact-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+  width: min(100%, 900px);
+}
+.contact-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px;
+  align-items: center;
+  min-height: 156px;
+  overflow: hidden;
+  padding: 22px 24px;
+  border: 1px solid #ffffff22;
+  border-radius: 13px;
+  background: #17191d;
+  box-shadow: 0 8px 24px #0004;
+  isolation: isolate;
+}
+.contact-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: .28;
+  background: radial-gradient(circle at 5% 100%, #ffffff30 0 18%, transparent 18.5%), linear-gradient(135deg, transparent 55%, #ffffff16 55.2% 66%, transparent 66.2%);
+  transition: transform .35s ease, opacity .35s ease;
+}
+.contact-card:hover::before { transform: scale(1.08); opacity: .42; }
+.contact-card-email {
+  grid-column: 1 / -1;
+  min-height: 156px;
+  background: linear-gradient(110deg, #a91e24, #8c2024);
+}
+.contact-card-github { background: linear-gradient(115deg, #111827, #0b1020); }
+.contact-card-linkedin { background: linear-gradient(115deg, #0878ad, #145072); }
+.contact-card-phone { background: linear-gradient(115deg, #3b3d40, #222426); }
+.contact-card-copy { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.contact-card-copy > strong { color: #fff; font-size: 19px; font-weight: 700; }
+.contact-card-description { color: #ffffffb8; font-size: 13px; line-height: 1.45; }
+.contact-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  margin-top: 6px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: #ffffffd9;
+  color: #11151a;
+  font-size: 13px;
+  font-weight: 700;
+}
+.contact-card-action svg { width: 14px; height: 14px; }
+.contact-card-symbol {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 3px solid #ffffff99;
+  border-radius: 14px;
+  color: white;
+}
+.contact-card-symbol svg { width: 32px; height: 32px; }
+.contact-card:hover { transform: translateY(-3px); border-color: #ffffff75; }
+@media (max-width: 700px) {
+  .footer-contact-grid { grid-template-columns: 1fr; gap: 12px; }
+  .contact-card-email { grid-column: auto; }
+  .contact-card { min-height: 142px; padding: 18px; }
+  .contact-card-symbol { width: 50px; height: 50px; }
+}
+.contact-card::before { z-index: 0; pointer-events: none; }
+.contact-card-symbol { position: relative; z-index: 1; }
+
+/* Glossy, colored skill badges inspired by the supplied icon reference. */
+.about-skill-icon {
+  --skill-hue: 205;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  border: 1px solid #ffffff75;
+  border-radius: 50%;
+  background: linear-gradient(145deg, hsl(var(--skill-hue) 92% 66%), hsl(var(--skill-hue) 84% 46%) 60%, hsl(var(--skill-hue) 72% 34%));
+  color: #fff;
+  filter: drop-shadow(0 3px 5px #0007);
+  box-shadow: inset 0 1px 3px #ffffffa8, inset 0 -4px 7px #0005;
+  transition: transform .2s ease, filter .2s ease;
+}
+.about-skill-icon-code { --skill-hue: 25; }
+.about-skill-icon-database { --skill-hue: 193; }
+.about-skill-icon-api { --skill-hue: 158; }
+.about-skill-icon-network { --skill-hue: 322; }
+.about-skill-icon-layers { --skill-hue: 215; }
+.about-skill-icon-ai { --skill-hue: 46; }
+.about-skill-icon-model { --skill-hue: 267; }
+.about-skill-icon-data { --skill-hue: 28; }
+.about-skill-icon-deploy { --skill-hue: 198; }
+.about-skill:hover .about-skill-icon {
+  transform: translateY(-2px) scale(1.08);
+  filter: drop-shadow(0 5px 8px #0008);
+}
+@media (max-width: 700px) {
+  .about-skill-icon { width: 36px; height: 36px; padding: 8px; }
+}
+
+/* Individual glossy skill marks, matching the raised icon badges in the reference. */
+.about-skills { gap: 16px; }
+.about-skill { position: relative; width: 48px; height: 48px; justify-content: center; gap: 0; }
+.about-skill-icon {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse 48% 25% at 34% 16%, #ffffffd9 0%, #ffffff4a 46%, transparent 100%),
+    linear-gradient(145deg, hsl(var(--skill-hue) 96% 66%), hsl(var(--skill-hue) 86% 48%) 58%, hsl(var(--skill-hue) 72% 32%));
+  color: #fff;
+  filter: none;
+  box-shadow: inset 0 2px 3px #ffffff85, inset 0 -5px 7px #0008, 0 2px 0 #ffffff25, 0 5px 8px #0009;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.about-skill-icon text { fill: currentColor; }
+.about-skill:hover .about-skill-icon {
+  transform: translateY(-2px) scale(1.07);
+  box-shadow: inset 0 2px 3px #ffffffa0, inset 0 -5px 7px #0008, 0 3px 0 #ffffff35, 0 8px 12px #000a;
+}
+@media (max-width: 700px) {
+  .about-skills { gap: 13px; }
+  .about-skill, .about-skill-icon { width: 44px; height: 44px; }
+}
+
+/* A quiet charcoal display tray for a consistent grid of glossy logo badges. */
+.about-skill-marquee {
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 16px;
+  padding: 20px;
+  overflow: visible;
+  border: 1px solid #ffffff12;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #181a1e, #0d0e11);
+  mask-image: none;
+  box-shadow: inset 0 1px 0 #ffffff0b, 0 14px 34px #0007;
+}
+.about-skills {
+  display: grid;
+  grid-template-columns: repeat(6, 58px);
+  gap: 18px;
+  width: auto;
+  padding: 0;
+}
+.about-skill {
+  width: 58px;
+  height: 58px;
+  justify-content: center;
+  cursor: default;
+}
+.about-skill-icon {
+  width: 58px;
+  height: 58px;
+  padding: 13px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse 53% 28% at 31% 15%, #ffffffdb 0%, #ffffff53 42%, transparent 100%),
+    linear-gradient(145deg, hsl(var(--skill-hue) 94% 66%), hsl(var(--skill-hue) 82% 46%) 57%, hsl(var(--skill-hue) 72% 30%));
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+  filter: none;
+  box-shadow: inset 0 2px 3px #ffffff7c, inset 0 -5px 7px #0008, 0 1px 0 #ffffff20, 0 5px 9px #000a;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.about-skill-icon text { fill: #fff; filter: drop-shadow(0 1px 1px #0007); }
+.about-skill:hover .about-skill-icon {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: inset 0 2px 3px #ffffff8c, inset 0 -5px 7px #0008, 0 2px 0 #ffffff25, 0 8px 12px #000b;
+}
+@media (max-width: 850px) {
+  .about-skills { grid-template-columns: repeat(4, 58px); }
+}
+@media (max-width: 520px) {
+  .about-skill-marquee { width: 100%; padding: 16px; }
+  .about-skills { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-items: center; gap: 15px; }
+}
+.about-skill-javascript { --skill-hue: 48; }
+.about-skill-express { --skill-hue: 220; }
+.about-skill-python { --skill-hue: 210; }
+.about-skill-fastapi { --skill-hue: 145; }
+.about-skill-docker { --skill-hue: 198; }
+.about-skill-git { --skill-hue: 24; }
+.about-skill-figma { --skill-hue: 320; }
+.about-skill-react { --skill-hue: 198; }
+.about-skill-postgresql { --skill-hue: 215; }
+.about-skill-tensorflow { --skill-hue: 30; }
+.about-skill-pytorch { --skill-hue: 24; }
+.about-skill-langchain { --skill-hue: 165; }
+
+/* Saturated, glassy badge colors and deeper polished relief. */
+.about-skill-marquee { background: #171717; }
+.about-skill-icon {
+  --skill-saturation: 94%;
+  --skill-top-light: 64%;
+  --skill-bottom-light: 27%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  overflow: hidden;
+  border: 2px solid #ffffff5c;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse 70% 34% at 31% 6%, #ffffffeb 0%, #ffffff8a 18%, #ffffff29 44%, transparent 78%),
+    linear-gradient(145deg, hsl(var(--skill-hue) var(--skill-saturation) var(--skill-top-light)) 0%, hsl(var(--skill-hue) var(--skill-saturation) 49%) 44%, hsl(var(--skill-hue) var(--skill-saturation) var(--skill-bottom-light)) 100%);
+  color: #fff;
+  box-shadow:
+    inset 0 2px 2px #ffffffbd,
+    inset 1px 0 3px #ffffff61,
+    inset 0 -4px 7px #0009,
+    0 1px 0 #ffffff37,
+    0 4px 0 #0008,
+    0 8px 13px #000a;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.about-skill-icon::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 3px 4px auto;
+  height: 35%;
+  border-radius: 50% 50% 45% 45%;
+  background: linear-gradient(180deg, #ffffff8c, #ffffff20 46%, transparent);
+  filter: blur(.3px);
+  pointer-events: none;
+}
+.about-skill-icon::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 3px;
+  border: 1px solid #ffffff38;
+  border-radius: 50%;
+  box-shadow: inset 0 1px 2px #ffffff45, inset 0 -3px 5px #0005;
+  pointer-events: none;
+}
+.about-skill-icon > svg {
+  position: relative;
+  z-index: 1;
+  width: 55%;
+  height: 55%;
+  overflow: visible;
+  color: #fff;
+  filter: drop-shadow(0 1px 1px #0009);
+}
+.about-skill-icon > svg text { fill: #fff; stroke: none; }
+.about-skill:hover .about-skill-icon {
+  transform: translateY(-3px) scale(1.045);
+  box-shadow: inset 0 2px 2px #ffffffc9, inset 1px 0 3px #ffffff70, inset 0 -4px 7px #0009, 0 1px 0 #ffffff44, 0 5px 0 #0008, 0 11px 16px #000b;
+}
+.about-skill-javascript { --skill-hue: 145; --skill-saturation: 88%; --skill-top-light: 62%; --skill-bottom-light: 25%; }
+.about-skill-express { --skill-hue: 215; --skill-saturation: 10%; --skill-top-light: 78%; --skill-bottom-light: 34%; }
+.about-skill-python { --skill-hue: 225; --skill-saturation: 92%; --skill-top-light: 66%; --skill-bottom-light: 26%; }
+.about-skill-fastapi { --skill-hue: 176; --skill-saturation: 90%; --skill-top-light: 62%; --skill-bottom-light: 25%; }
+.about-skill-docker { --skill-hue: 202; --skill-saturation: 94%; --skill-top-light: 65%; --skill-bottom-light: 24%; }
+.about-skill-git { --skill-hue: 25; --skill-saturation: 96%; --skill-top-light: 66%; --skill-bottom-light: 26%; }
+.about-skill-figma { --skill-hue: 275; --skill-saturation: 88%; --skill-top-light: 65%; --skill-bottom-light: 26%; }
+.about-skill-react { --skill-hue: 350; --skill-saturation: 90%; --skill-top-light: 63%; --skill-bottom-light: 27%; }
+.about-skill-postgresql { --skill-hue: 190; --skill-saturation: 92%; --skill-top-light: 64%; --skill-bottom-light: 27%; }
+.about-skill-tensorflow { --skill-hue: 42; --skill-saturation: 96%; --skill-top-light: 67%; --skill-bottom-light: 26%; }
+.about-skill-pytorch { --skill-hue: 12; --skill-saturation: 92%; --skill-top-light: 66%; --skill-bottom-light: 25%; }
+.about-skill-langchain { --skill-hue: 160; --skill-saturation: 88%; --skill-top-light: 62%; --skill-bottom-light: 24%; }
+
+/* Match the compact glossy badge reference: subtle shine, two-tone relief, no tray. */
+.about-skill-marquee {
+  width: fit-content;
+  margin-top: 18px;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.about-skills {
+  grid-template-columns: repeat(4, 56px);
+  gap: 18px 20px;
+}
+.about-skill { width: 56px; height: 56px; }
+.about-skill-icon {
+  width: 56px;
+  height: 56px;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid #ffffff60;
+  background:
+    radial-gradient(ellipse 55% 30% at 28% 14%, #ffffff8c 0%, #ffffff32 42%, transparent 80%),
+    linear-gradient(145deg, hsl(var(--skill-hue) var(--skill-saturation) var(--skill-top-light)) 0%, hsl(var(--skill-hue) var(--skill-saturation) 48%) 53%, hsl(var(--skill-hue) var(--skill-saturation) var(--skill-bottom-light)) 100%);
+  box-shadow: inset 0 1px 2px #ffffff8a, inset 0 -3px 5px #0007, 0 1px 0 #ffffff2d, 0 4px 7px #0008;
+}
+.about-skill-icon::before {
+  inset: 3px 5px auto;
+  height: 24%;
+  background: linear-gradient(180deg, #ffffff6f, #ffffff16 58%, transparent);
+  filter: none;
+}
+.about-skill-icon::after {
+  inset: 3px;
+  border-color: #ffffff24;
+  box-shadow: inset 0 1px 2px #ffffff38, inset 0 -2px 4px #0004;
+}
+.about-skill-icon > svg { width: 57%; height: 57%; }
+.about-skill:hover .about-skill-icon {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: inset 0 1px 2px #ffffffa0, inset 0 -3px 5px #0007, 0 1px 0 #ffffff38, 0 6px 9px #0009;
+}
+@media (max-width: 850px) {
+  .about-skills { grid-template-columns: repeat(4, 56px); gap: 16px; }
+}
+@media (max-width: 520px) {
+  .about-skill-marquee { width: fit-content; padding: 0; }
+  .about-skills { grid-template-columns: repeat(4, 48px); gap: 13px; }
+  .about-skill, .about-skill-icon { width: 48px; height: 48px; }
+  .about-skill-icon { padding: 10px; }
+}
+
+/* Glass-backed skill tiles inspired by the reference portfolio. */
+.about-skills-block { overflow: visible; }
+.about-skill-marquee {
+  width: 100%;
+  margin-top: 18px;
+  padding: 8px 0 24px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.about-skills {
+  display: grid;
+  grid-template-columns: repeat(6, 46px);
+  justify-content: start;
+  gap: 38px 20px;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
+.about-skill { width: 46px; height: 46px; padding: 0; }
+.about-skill-badge {
+  position: relative;
+  display: block;
+  width: 46px;
+  height: 46px;
+  outline: none;
+  perspective: 24em;
+  transform-style: preserve-3d;
+  -webkit-tap-highlight-color: transparent;
+}
+.about-skill-back,
+.about-skill-glass {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+}
+.about-skill-back {
+  transform: rotate(15deg);
+  transform-origin: 100% 100%;
+  background: linear-gradient(145deg, hsl(var(--skill-hue) 92% 68%), hsl(var(--skill-hue) 88% 47%) 58%, hsl(var(--skill-hue) 78% 32%));
+  box-shadow: 0 5px 14px #0008, inset 0 1px 1px #ffffff80;
+  transition: transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-glass {
+  transform-style: preserve-3d;
+  background: #ffffff24;
+  border: 1px solid #ffffff54;
+  box-shadow: inset 0 1px 1px #ffffff75, inset 0 -1px 2px #0003;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform .3s cubic-bezier(.83, 0, .17, 1), background .3s ease;
+}
+.about-skill-logo {
+  width: 24px;
+  height: 24px;
+  overflow: visible;
+  color: #fff;
+  filter: drop-shadow(0 1px 1px #0005);
+}
+.about-skill-logo text { fill: #fff; stroke: none; }
+.about-skill-tooltip {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 9px);
+  left: 50%;
+  padding: 4px 8px;
+  border: 1px solid #ffffff24;
+  border-radius: 6px;
+  background: #111318f2;
+  color: #f3f5f7;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -3px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+.about-skill-badge:hover .about-skill-back,
+.about-skill-badge:focus-visible .about-skill-back {
+  transform: rotate(25deg) translate3d(-.35em, -.35em, .5em);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  transform: translateZ(1.5em);
+  background: #ffffff32;
+}
+.about-skill-badge:hover .about-skill-tooltip,
+.about-skill-badge:focus-visible .about-skill-tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.about-skill-javascript { --skill-hue: 145; }
+.about-skill-express { --skill-hue: 220; }
+.about-skill-python { --skill-hue: 215; }
+.about-skill-fastapi { --skill-hue: 175; }
+.about-skill-docker { --skill-hue: 201; }
+.about-skill-git { --skill-hue: 25; }
+.about-skill-figma { --skill-hue: 275; }
+.about-skill-react { --skill-hue: 350; }
+.about-skill-postgresql { --skill-hue: 190; }
+.about-skill-tensorflow { --skill-hue: 42; }
+.about-skill-pytorch { --skill-hue: 12; }
+.about-skill-langchain { --skill-hue: 160; }
+@media (max-width: 850px) {
+  .about-skills { grid-template-columns: repeat(5, 44px); gap: 34px 18px; }
+  .about-skill, .about-skill-badge { width: 44px; height: 44px; }
+  .about-skill-logo { width: 23px; height: 23px; }
+}
+@media (max-width: 520px) {
+  .about-skills { grid-template-columns: repeat(4, 42px); gap: 32px 16px; }
+  .about-skill, .about-skill-badge { width: 42px; height: 42px; }
+  .about-skill-back, .about-skill-glass { border-radius: 12px; }
+  .about-skill-logo { width: 21px; height: 21px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-skill-back, .about-skill-glass, .about-skill-tooltip { transition: none; }
+}
+
+/* Tint the translucent face with each badge's own hue, as in the reference. */
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-glass-saturation, 82%) 76% / .46),
+    hsl(var(--skill-hue) var(--skill-glass-saturation, 82%) 48% / .34));
+  border-color: hsl(var(--skill-hue) 72% 88% / .58);
+  box-shadow: inset 0 1px 1px #ffffff90, inset 0 -2px 3px #0003;
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-glass-saturation, 82%) 82% / .56),
+    hsl(var(--skill-hue) var(--skill-glass-saturation, 82%) 50% / .42));
+}
+.about-skill-express { --skill-glass-saturation: 8%; }
+.about-skill-python { --skill-hue: 225; }
+.about-skill-sql { --skill-hue: 194; }
+.about-skill-numpy { --skill-hue: 208; }
+.about-skill-pandas { --skill-hue: 270; }
+.about-skill-matplotlib { --skill-hue: 28; }
+.about-skill-sklearn { --skill-hue: 140; }
+.about-skill-pytorch { --skill-hue: 14; }
+.about-skill-tensorflow { --skill-hue: 40; }
+.about-skill-keras { --skill-hue: 350; }
+.about-skill-learning { --skill-hue: 185; }
+.about-skill-feature { --skill-hue: 320; }
+.about-skill-evaluation { --skill-hue: 145; }
+.about-skill-nlp { --skill-hue: 210; }
+.about-skill-langchain { --skill-hue: 165; }
+.about-skill-langgraph { --skill-hue: 280; }
+.about-skill-vectordb { --skill-hue: 190; }
+.about-skill-fastapi { --skill-hue: 176; }
+.about-skill-git { --skill-hue: 25; }
+.about-skill-github { --skill-hue: 215; }
+.about-skill-docker { --skill-hue: 202; }
+.about-skill-aws { --skill-hue: 38; }
+.about-skill-llm { --skill-hue: 260; }
+.about-skill-huggingface { --skill-hue: 50; }
+.about-skill-postgresql { --skill-hue: 215; }
+.about-skill-sqlalchemy { --skill-hue: 310; }
+.about-skill-rag { --skill-hue: 188; }
+.about-skill-finetuning { --skill-hue: 235; }
+.about-skill-llmops { --skill-hue: 325; }
+
+/* Match the reference glass face: neutral translucent white over the colored plate. */
+.about-skill-glass {
+  transform-origin: 80% 50%;
+  border: 0;
+  border-radius: 1.25em;
+  background: hsla(0, 0%, 100%, .15);
+  box-shadow: inset 0 0 0 .1em hsla(0, 0%, 100%, .3);
+  backdrop-filter: blur(.75em);
+  -webkit-backdrop-filter: blur(.75em);
+  transition: opacity .3s cubic-bezier(.83, 0, .17, 1), transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  transform: translateZ(2em);
+  background: hsla(0, 0%, 100%, .15);
+}
+
+/* Match the reference's colored backing plate geometry and hover motion. */
+.about-skill-back {
+  transform: rotate(15deg);
+  transform-origin: 100% 100%;
+  border-radius: 1.25em;
+  background: hsl(var(--skill-hue) var(--skill-saturation, 86%) var(--skill-base-lightness, 42%));
+  box-shadow: none;
+  transition: opacity .3s cubic-bezier(.83, 0, .17, 1), transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-badge:hover .about-skill-back,
+.about-skill-badge:focus-visible .about-skill-back {
+  transform: rotate(25deg) translate3d(-.5em, -.5em, .5em);
+}
+.about-skill-express { --skill-saturation: 8%; --skill-base-lightness: 42%; }
+
+
+/* Match the reference logo mark dimensions. */
+.about-skill-logo {
+  width: 26px;
+  height: 26px;
+}
+@media (max-width: 520px) {
+  .about-skill-logo { width: 26px; height: 26px; }
+}
+
+/* Stronger colored glass: more backdrop blur and contrast from each tile's own hue. */
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 70% / .34),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 42% / .42));
+  box-shadow: inset 0 0 0 .1em hsla(0, 0%, 100%, .36), inset 0 -2px 5px #0003;
+  backdrop-filter: blur(1em) saturate(1.35) contrast(1.08);
+  -webkit-backdrop-filter: blur(1em) saturate(1.35) contrast(1.08);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 74% / .4),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 44% / .48));
+}
+
+/* Let the offset colored backing plate remain visible through the tinted glass. */
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 70% / .22),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 38% / .28));
+  box-shadow: inset 0 0 0 .1em hsla(0, 0%, 100%, .4), inset 0 -2px 5px #0003;
+  backdrop-filter: blur(.75em) saturate(1.7) contrast(1.18);
+  -webkit-backdrop-filter: blur(.75em) saturate(1.7) contrast(1.18);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 74% / .27),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 42% / .34));
+}
+
+/* Keep the colored glass face tinted but opaque enough to hide the offset plate underneath. */
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 64% / .78),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 36% / .84));
+  box-shadow: inset 0 0 0 .1em hsla(0, 0%, 100%, .42), inset 0 -3px 6px #0004;
+  backdrop-filter: blur(.75em) saturate(1.35) contrast(1.12);
+  -webkit-backdrop-filter: blur(.75em) saturate(1.35) contrast(1.12);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 67% / .82),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 38% / .88));
+}
+
+/* Increase the badge hue visible on the glass face. */
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 65% / .9),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 37% / .94));
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 68% / .93),
+    hsl(var(--skill-hue) var(--skill-saturation, 86%) 39% / .96));
+}
+
+.about-skill-glass {
+  box-shadow:
+    inset 0 0 0 .1em hsla(0, 0%, 100%, .4),
+    inset 0 3px 5px hsla(0, 0%, 100%, .18),
+    inset 0 -6px 9px hsla(0, 0%, 0%, .48),
+    inset 3px 0 6px hsla(0, 0%, 0%, .14);
+}
+
+.about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 64% / .96),
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 36% / .98));
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 67% / .98),
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 38% / .99));
+}
+
+.about-skill-glass {
+  backdrop-filter: blur(1.15em) saturate(1.35) contrast(1.12);
+  -webkit-backdrop-filter: blur(1.15em) saturate(1.35) contrast(1.12);
+}
+
+/* Add a softer, more rounded pudding-like depth to each glossy skill tile. */
+.about-skill-glass {
+  backdrop-filter: blur(1.5em) saturate(1.4) contrast(1.14);
+  -webkit-backdrop-filter: blur(1.5em) saturate(1.4) contrast(1.14);
+  box-shadow:
+    inset 0 0 0 .1em hsla(0, 0%, 100%, .42),
+    inset 0 4px 8px hsla(0, 0%, 100%, .25),
+    inset 0 -8px 12px hsla(0, 0%, 0%, .48),
+    inset 3px 0 8px hsla(0, 0%, 0%, .18),
+    0 4px 8px hsla(0, 0%, 0%, .3);
+}
+.about-skill-back {
+  box-shadow: 0 .25em .5em #0008, inset 0 1px 2px #ffffff76;
+}
+.about-skill-badge {
+  filter: drop-shadow(0 .25em .4em #0007);
+}
+.about-skill-badge:hover,
+.about-skill-badge:focus-visible {
+  filter: drop-shadow(0 .4em .55em #0009);
+}
+
+/* Unify the face and colored backing like the reference badge. */
+.about-skill-back {
+  transform: rotate(0deg);
+  background: hsl(var(--skill-hue) var(--skill-saturation, 92%) 45%);
+  box-shadow: 0 5px 10px #0008;
+}
+.about-skill-badge:hover .about-skill-back,
+.about-skill-badge:focus-visible .about-skill-back {
+  transform: rotate(15deg) translate3d(-.35em, -.35em, .5em);
+}
+.about-skill-glass {
+  position: absolute;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(145deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 61%),
+    hsl(var(--skill-hue) var(--skill-saturation, 100%) 43%));
+  box-shadow:
+    inset 0 0 0 .1em hsla(0, 0%, 100%, .34),
+    inset 0 4px 7px hsla(0, 0%, 100%, .24),
+    inset 0 -7px 11px hsla(0, 0%, 0%, .34),
+    0 5px 11px #0008;
+  backdrop-filter: blur(.75em) saturate(1.25);
+  -webkit-backdrop-filter: blur(.75em) saturate(1.25);
+}
+.about-skill-glass::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 1px 3px auto;
+  height: 27%;
+  border-radius: 1.2em 1.2em 48% 48%;
+  background: linear-gradient(180deg, #ffffff9e, #ffffff42 30%, #ffffff00);
+  pointer-events: none;
+}
+.about-skill-logo { position: relative; z-index: 1; }
+.about-skill-express .about-skill-glass {
+  background: linear-gradient(145deg, #a5a7aa, #696b70 58%, #44464a);
+}
+
+/* Restore the supplied layered glass badge structure. */
+.about-skill-back {
+  transform: rotate(15deg);
+  transform-origin: 100% 100%;
+  border-radius: 1.25em;
+  background: hsl(var(--skill-hue) var(--skill-saturation, 92%) var(--skill-base-lightness, 42%));
+  box-shadow: none;
+  transition: opacity .3s cubic-bezier(.83, 0, .17, 1), transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-glass {
+  transform-origin: 80% 50%;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1.25em;
+  background: hsla(0, 0%, 100%, .15);
+  box-shadow: inset 0 0 0 .1em hsla(0, 0%, 100%, .3);
+  backdrop-filter: blur(.75em);
+  -webkit-backdrop-filter: blur(.75em);
+  transition: opacity .3s cubic-bezier(.83, 0, .17, 1), transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-glass::before { opacity: .45; }
+.about-skill-express .about-skill-glass { background: hsla(0, 0%, 100%, .15); }
+.about-skill-badge:hover .about-skill-back,
+.about-skill-badge:focus-visible .about-skill-back {
+  transform: rotate(25deg) translate3d(-.5em, -.5em, .5em);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  transform: translateZ(2em);
+  background: hsla(0, 0%, 100%, .15);
+}
+
+/* Two-layer glass badge geometry and filled logo marks. */
+.about-skills { gap: 22px; }
+.about-skill, .about-skill-badge { width: 48px; height: 48px; }
+.about-skill-badge { filter: none; }
+.about-skill-back {
+  inset: 0;
+  transform: translate(6px, -6px) rotate(-6deg);
+  border-radius: 22%;
+  background: hsl(var(--skill-hue) var(--skill-saturation, 82%) var(--skill-base-lightness, 36%));
+  box-shadow: none;
+  transition: transform .3s cubic-bezier(.83, 0, .17, 1);
+}
+.about-skill-glass {
+  inset: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 22%;
+  border: 1px solid rgba(255,255,255,.25);
+  background: linear-gradient(180deg,
+    hsl(var(--skill-hue) var(--skill-saturation, 82%) 64% / .7),
+    hsl(var(--skill-hue) var(--skill-saturation, 82%) 38% / .9));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+}
+.about-skill-glass::before { display: none; }
+.about-skill-logo {
+  position: relative;
+  z-index: 1;
+  width: 55%;
+  height: 55%;
+  color: #fff;
+  fill: currentColor;
+  stroke: none;
+  filter: none;
+}
+.about-skill-logo text { fill: currentColor; stroke: none; }
+.about-skill-badge:hover .about-skill-back,
+.about-skill-badge:focus-visible .about-skill-back {
+  transform: translate(6px, -6px) rotate(12deg) translateZ(.5em);
+}
+.about-skill-badge:hover .about-skill-glass,
+.about-skill-badge:focus-visible .about-skill-glass {
+  transform: translateZ(1.5em);
+}
+.about-skill-javascript { --skill-hue: 145; --skill-saturation: 74%; --skill-base-lightness: 32%; }
+.about-skill-express { --skill-hue: 220; --skill-saturation: 8%; --skill-base-lightness: 35%; }
+.about-skill-python { --skill-hue: 220; --skill-saturation: 78%; --skill-base-lightness: 32%; }
+.about-skill-fastapi { --skill-hue: 176; --skill-saturation: 75%; --skill-base-lightness: 30%; }
+.about-skill-docker { --skill-hue: 202; --skill-saturation: 78%; --skill-base-lightness: 30%; }
+.about-skill-git { --skill-hue: 25; --skill-saturation: 80%; --skill-base-lightness: 34%; }
+.about-skill-figma { --skill-hue: 275; --skill-saturation: 70%; --skill-base-lightness: 32%; }
+.about-skill-react { --skill-hue: 350; --skill-saturation: 78%; --skill-base-lightness: 32%; }
+.about-skill-postgresql { --skill-hue: 205; --skill-saturation: 70%; --skill-base-lightness: 32%; }
+.about-skill-tensorflow { --skill-hue: 38; --skill-saturation: 82%; --skill-base-lightness: 32%; }
+.about-skill-keras { --skill-hue: 355; --skill-saturation: 70%; --skill-base-lightness: 33%; }
+.about-skill-pytorch { --skill-hue: 14; --skill-saturation: 76%; --skill-base-lightness: 33%; }
+.about-skill-langchain { --skill-hue: 160; --skill-saturation: 65%; --skill-base-lightness: 31%; }
+.about-skill-sql { --skill-hue: 192; --skill-base-lightness: 34%; }
+.about-skill-numpy { --skill-hue: 210; --skill-base-lightness: 32%; }
+.about-skill-pandas { --skill-hue: 268; --skill-base-lightness: 32%; }
+.about-skill-sklearn { --skill-hue: 32; --skill-base-lightness: 34%; }
+.about-skill-learning { --skill-hue: 180; --skill-base-lightness: 31%; }
+.about-skill-nlp { --skill-hue: 215; --skill-base-lightness: 33%; }
+.about-skill-llm { --skill-hue: 265; --skill-base-lightness: 32%; }
+.about-skill-rag { --skill-hue: 176; --skill-base-lightness: 31%; }
+.about-skill-finetuning { --skill-hue: 240; --skill-base-lightness: 32%; }
+.about-skill-langgraph { --skill-hue: 285; --skill-base-lightness: 32%; }
+.about-skill-vectordb { --skill-hue: 190; --skill-base-lightness: 32%; }
+.about-skill-huggingface { --skill-hue: 49; --skill-base-lightness: 34%; }
+.about-skill-sqlalchemy { --skill-hue: 325; --skill-base-lightness: 32%; }
+.about-skill-feature { --skill-hue: 310; --skill-base-lightness: 32%; }
+.about-skill-evaluation { --skill-hue: 145; --skill-base-lightness: 32%; }
+.about-skill-aws { --skill-hue: 38; --skill-base-lightness: 34%; }
+.about-skill-git { --skill-hue: 24; --skill-base-lightness: 33%; }
+.about-skill-github { --skill-hue: 220; --skill-base-lightness: 34%; }
+.about-skill-llmops { --skill-hue: 330; --skill-base-lightness: 32%; }
+@media (max-width: 850px) {
+  .about-skill, .about-skill-badge, .about-skill-glass { width: 48px; height: 48px; }
+  .about-skill-logo { width: 55%; height: 55%; }
+}
+@media (max-width: 520px) {
+  .about-skills { gap: 20px; }
+  .about-skill, .about-skill-badge, .about-skill-glass { width: 48px; height: 48px; }
+}
+
+/* Keep the site canvas at the requested near-black charcoal. */
+body,
+.hero-shell,
+.sky-descent,
+.footer { background: #181818; }
+
+.about-skill-back,
+.about-skill-glass {
+  border-radius: 1.25em;
+}
+
+/* Fit nine skill badges per desktop row and leave space for hover labels. */
+.about-skills {
+  grid-template-columns: repeat(9, 48px);
+  column-gap: 28px;
+  row-gap: 44px;
+}
+@media (max-width: 850px) {
+  .about-skills { grid-template-columns: repeat(6, 48px); }
+}
+@media (max-width: 520px) {
+  .about-skills { grid-template-columns: repeat(4, 48px); gap: 40px 24px; }
+}

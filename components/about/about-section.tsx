@@ -1,31 +1,44 @@
 import Image from "next/image";
+import type { SimpleIcon } from "simple-icons";
+import type { IconType } from "react-icons";
+import { FaAws } from "react-icons/fa";
+import {
+  siPython, siNumpy, siPandas, siScikitlearn, siPytorch, siTensorflow,
+  siKeras, siLangchain, siLanggraph, siHuggingface, siFastapi,
+  siPostgresql, siSqlalchemy, siDocker, siGit, siGithub,
+} from "simple-icons";
 import { SectionTitle } from "../shared/section-title";
 
-const skills = [
-  { name: "Python", icon: "code" }, { name: "SQL", icon: "database" },
-  { name: "FastAPI", icon: "api" }, { name: "PostgreSQL", icon: "database" },
-  { name: "SQLAlchemy", icon: "database" }, { name: "LangChain", icon: "network" },
-  { name: "LangGraph", icon: "network" }, { name: "RAG", icon: "layers" },
-  { name: "FAISS", icon: "layers" }, { name: "Gemini", icon: "ai" },
-  { name: "LangSmith", icon: "ai" }, { name: "Hugging Face", icon: "ai" },
-  { name: "PyTorch", icon: "model" }, { name: "TensorFlow", icon: "model" },
-  { name: "scikit-learn", icon: "model" }, { name: "ML", icon: "model" }, { name: "LLMOps", icon: "deploy" }, { name: "Pandas", icon: "data" },
-  { name: "NumPy", icon: "data" }, { name: "Docker", icon: "deploy" },
-  { name: "AWS", icon: "deploy" }, { name: "GitHub Actions", icon: "deploy" },
-] as const;
+type Skill = { name: string; slug: string; icon?: SimpleIcon; component?: IconType };
 
-function SkillIcon({ kind }: { kind: (typeof skills)[number]["icon"] }) {
+const skills: Skill[] = [
+  { name: "Python", slug: "python", icon: siPython },
+  { name: "NumPy", slug: "numpy", icon: siNumpy },
+  { name: "Pandas", slug: "pandas", icon: siPandas },
+  { name: "scikit-learn", slug: "sklearn", icon: siScikitlearn },
+  { name: "PyTorch", slug: "pytorch", icon: siPytorch },
+  { name: "TensorFlow", slug: "tensorflow", icon: siTensorflow },
+  { name: "Keras", slug: "keras", icon: siKeras },
+  { name: "LangChain", slug: "langchain", icon: siLangchain },
+  { name: "LangGraph", slug: "langgraph", icon: siLanggraph },
+  { name: "Hugging Face", slug: "huggingface", icon: siHuggingface },
+  { name: "FastAPI", slug: "fastapi", icon: siFastapi },
+  { name: "PostgreSQL", slug: "postgresql", icon: siPostgresql },
+  { name: "SQLAlchemy", slug: "sqlalchemy", icon: siSqlalchemy },
+  { name: "Docker", slug: "docker", icon: siDocker },
+  { name: "AWS", slug: "aws", component: FaAws },
+  { name: "Git", slug: "git", icon: siGit },
+  { name: "GitHub", slug: "github", icon: siGithub },
+];
+
+function SkillIcon({ skill }: { skill: Skill }) {
+  if (skill.component) {
+    const BrandIcon = skill.component;
+    return <BrandIcon className="about-skill-logo" aria-label={skill.name} role="img" />;
+  }
   return (
-    <svg className="about-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      {kind === "code" && <><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" /></>}
-      {kind === "database" && <><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></>}
-      {kind === "api" && <><path d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z"/></>}
-      {kind === "network" && <><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="m7 7 4 9m6-9-4 9m-6-10h10"/></>}
-      {kind === "layers" && <><path d="m3 8 9-5 9 5-9 5-9-5Zm0 4 9 5 9-5m-18 4 9 5 9-5"/></>}
-      {kind === "ai" && <><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Zm7 13 .9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9L19 15Z"/></>}
-      {kind === "model" && <><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 14l2-5 2 5m-3-.8h2"/></>}
-      {kind === "data" && <><path d="M4 20V11m5 9V5m5 15v-7m5 7V3M2 20h20"/><circle cx="9" cy="5" r="1"/><circle cx="14" cy="13" r="1"/></>}
-      {kind === "deploy" && <><path d="M3 16h17a3 3 0 0 0 0-6 5 5 0 0 0-9-2 4 4 0 0 0-8 2 3 3 0 0 0 0 6Zm5 4h9m-7-3-2 3 2 2m5-5 2 3-2 2"/></>}
+    <svg className="about-skill-logo" viewBox="0 0 24 24" width="26" height="26" role="img" aria-label={skill.name} fill="currentColor" stroke="none">
+      {skill.icon && <path d={skill.icon.path} />}
     </svg>
   );
 }
@@ -50,18 +63,17 @@ export function AboutSection() {
           <div className="about-skills-block">
             <h3>Skills</h3>
             <div className="about-skill-marquee" aria-label="Technical skills">
-              <div className="about-skill-track">
-                {[false, true].map((duplicate) => (
-                  <ul className="about-skills" aria-hidden={duplicate || undefined} key={String(duplicate)}>
-                    {skills.map((skill) => (
-                      <li className="about-skill" key={skill.name}>
-                        <SkillIcon kind={skill.icon} />
-                        <span>{skill.name}</span>
-                      </li>
-                    ))}
-                  </ul>
+              <ul className="about-skills">
+                {skills.map((skill) => (
+                  <li className={`about-skill about-skill-${skill.slug}`} key={skill.name}>
+                    <div className="about-skill-badge" role="img" tabIndex={0} aria-label={skill.name}>
+                      <span className="about-skill-back" aria-hidden="true" />
+                      <span className="about-skill-glass" aria-hidden="true"><SkillIcon skill={skill} /></span>
+                      <span className="about-skill-tooltip" aria-hidden="true">{skill.name}</span>
+                    </div>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           </div>
           <p className="about-education"><strong>B.Tech, Artificial Intelligence and Data Science</strong><span>Viswajyothi College of Engineering and Technology · 2021–2025</span></p>
