@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="Arial,sans-serif">
+  <rect width="960" height="600" rx="18" fill="#06131c"/>
+  <rect x="32" y="32" width="896" height="536" rx="12" fill="#0b1d28" stroke="#1e4652" stroke-width="2"/>
+  <rect x="32" y="32" width="206" height="536" rx="12" fill="#091720"/>
+  <path d="M238 32v536" stroke="#1e4652" stroke-width="2"/>
+  <circle cx="70" cy="78" r="20" fill="#10b981"/>
+  <path d="M62 78h16M70 70v16" stroke="#04120f" stroke-width="4" stroke-linecap="round"/>
+  <text x="101" y="85" fill="#e2f1f5" font-size="25" font-weight="700">StockPilot</text>
+  <rect x="52" y="125" width="164" height="44" rx="8" fill="#10342f"/>
+  <rect x="68" y="139" width="15" height="15" rx="3" fill="#34d399"/>
+  <text x="94" y="154" fill="#a7f3d0" font-size="17" font-weight="700">Dashboard</text>
+  <text x="68" y="211" fill="#7895a0" font-size="15">Products</text>
+  <text x="68" y="255" fill="#7895a0" font-size="15">Stock history</text>
+  <text x="278" y="91" fill="#e2f1f5" font-size="28" font-weight="700">Inventory overview</text>
+  <text x="278" y="120" fill="#7895a0" font-size="15">Track products and stock movements</text>
+  <g>
+    <rect x="278" y="148" width="193" height="105" rx="9" fill="#10242e" stroke="#1e4652"/>
+    <rect x="490" y="148" width="193" height="105" rx="9" fill="#10242e" stroke="#1e4652"/>
+    <rect x="702" y="148" width="193" height="105" rx="9" fill="#10242e" stroke="#1e4652"/>
+    <text x="298" y="180" fill="#8ca8b2" font-size="14">Total products</text>
+    <text x="298" y="225" fill="#e2f1f5" font-size="34" font-weight="700">248</text>
+    <text x="510" y="180" fill="#8ca8b2" font-size="14">Units in stock</text>
+    <text x="510" y="225" fill="#e2f1f5" font-size="34" font-weight="700">3,482</text>
+    <text x="722" y="180" fill="#8ca8b2" font-size="14">Low stock items</text>
+    <text x="722" y="225" fill="#fbbf24" font-size="34" font-weight="700">12</text>
+  </g>
+  <rect x="278" y="278" width="617" height="254" rx="9" fill="#0d202a" stroke="#1e4652"/>
+  <text x="302" y="314" fill="#e2f1f5" font-size="19" font-weight="700">Recent stock movements</text>
+  <text x="302" y="354" fill="#7895a0" font-size="13">PRODUCT</text>
+  <text x="611" y="354" fill="#7895a0" font-size="13">TYPE</text>
+  <text x="757" y="354" fill="#7895a0" font-size="13">QUANTITY</text>
+  <path d="M302 370h568M302 414h568M302 458h568M302 502h568" stroke="#1e4652"/>
+  <text x="302" y="400" fill="#c6d9de" font-size="15">Wireless keyboard</text>
+  <text x="611" y="400" fill="#34d399" font-size="14">Stock in</text>
+  <text x="757" y="400" fill="#c6d9de" font-size="15">+24 units</text>
+  <text x="302" y="444" fill="#c6d9de" font-size="15">USB-C hub</text>
+  <text x="611" y="444" fill="#fb7185" font-size="14">Stock out</text>
+  <text x="757" y="444" fill="#c6d9de" font-size="15">−8 units</text>
+  <text x="302" y="488" fill="#c6d9de" font-size="15">Laptop stand</text>
+  <text x="611" y="488" fill="#34d399" font-size="14">Stock in</text>
+  <text x="757" y="488" fill="#c6d9de" font-size="15">+16 units</text>
+</svg>
