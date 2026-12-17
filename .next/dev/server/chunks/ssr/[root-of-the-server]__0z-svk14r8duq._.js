@@ -327,6 +327,14 @@ const skills = [
         icon: "model"
     },
     {
+        name: "ML",
+        icon: "model"
+    },
+    {
+        name: "LLMOps",
+        icon: "deploy"
+    },
+    {
         name: "Pandas",
         icon: "data"
     },

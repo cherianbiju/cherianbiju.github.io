@@ -9,7 +9,7 @@ const skills = [
   { name: "FAISS", icon: "layers" }, { name: "Gemini", icon: "ai" },
   { name: "LangSmith", icon: "ai" }, { name: "Hugging Face", icon: "ai" },
   { name: "PyTorch", icon: "model" }, { name: "TensorFlow", icon: "model" },
-  { name: "scikit-learn", icon: "model" }, { name: "Pandas", icon: "data" },
+  { name: "scikit-learn", icon: "model" }, { name: "ML", icon: "model" }, { name: "LLMOps", icon: "deploy" }, { name: "Pandas", icon: "data" },
   { name: "NumPy", icon: "data" }, { name: "Docker", icon: "deploy" },
   { name: "AWS", icon: "deploy" }, { name: "GitHub Actions", icon: "deploy" },
 ] as const;
