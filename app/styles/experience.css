@@ -78,18 +78,6 @@
   padding-inline: calc(100% * (1 - var(--stop-offset)) + var(--route-gap)) 0;
 }
 
-.experience-waypoint {
-  position: absolute;
-  top: 50%;
-  left: var(--waypoint-x);
-  z-index: 1;
-  width: 12px;
-  height: 12px;
-  border: 2px solid var(--flight-blue);
-  border-radius: 50%;
-  background: var(--flight-accent);
-  transform: translate(-50%, -50%);
-}
 
 .experience-entry {
   position: relative;
@@ -162,16 +150,6 @@
 .experience-skills svg { width: clamp(26px, 3.5vw, 43px); height: auto; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .experience-map[data-flight-motion] .experience-waypoint {
-    background: #071923;
-    transition: background-color .22s ease, box-shadow .22s ease;
-  }
-
-  .experience-map[data-flight-motion] [data-flight-arrived] .experience-waypoint {
-    background: var(--flight-accent);
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--flight-accent) 26%, transparent);
-  }
-
   .experience-map[data-flight-motion] :is(.experience-period, .experience-place) {
     --reveal: clamp(0, calc((var(--arrival, 0) - var(--copy-delay, 0)) * 3.6), 1);
     opacity: var(--reveal);
@@ -223,14 +201,7 @@
     padding-inline: 0 var(--route-gap);
   }
   .experience-map:not([data-flight-motion]) .experience-map-svg { visibility: hidden; }
-  .experience-map:not([data-flight-motion])::before {
-    content: "";
-    position: absolute;
-    inset: 0 22px 0 auto;
-    border-right: 2px dotted #1e4959;
-  }
   .experience-map:not([data-flight-motion]) .experience-plane { left: calc(100% - 16px); }
-  .experience-waypoint { width: 10px; height: 10px; }
   .experience-entry h3 { font-size: clamp(20px, 5.5vw, 30px); }
   .experience-skills { margin-top: 20px; }
 }
@@ -239,7 +210,7 @@
 .experience-map {
   max-width: 1000px;
   margin-inline: auto;
-  margin-top: clamp(8px, 1.2vw, 14px);
+  margin-top: clamp(20px, 2vw, 28px);
 }
 .experience {
   min-height: 100svh;
@@ -248,12 +219,6 @@
   justify-content: center;
   padding-block: clamp(48px, 5vw, 72px);
   scroll-margin-top: 0;
-}
-.experience-map::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 7px;
-  border-left: 2px dotted #1e4959;
 }
 .experience-map-svg,
 .experience-plane { display: none; }
@@ -269,7 +234,6 @@
   justify-content: stretch;
   padding: 0 0 0 32px;
 }
-.experience-waypoint { top: 50%; width: 11px; height: 11px; }
 .experience-entry {
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(220px, .8fr);
@@ -288,22 +252,44 @@
 .experience-entry h3 { grid-column: 1; margin-top: 4px; font-size: clamp(22px, 2.2vw, 30px); }
 .experience-place { grid-column: 1; margin-top: 3px; font-size: clamp(15px, 1.45vw, 18px); }
 .experience-detail { grid-column: 1; margin-top: 3px; font-size: 14px; }
-.experience-entry :is(.experience-period, h3, .experience-place, .experience-detail, .experience-skills li) {
-  opacity: 1 !important;
-  transform: none !important;
-  animation: none !important;
-}
 .experience-skills { grid-column: 2; grid-row: 1 / 5; min-height: 0; margin: 0; gap: 10px 20px; }
 .experience-skills li,
 .experience-skills li:nth-child(n) { --rest-tilt: 0deg; --rest-y: 0px; }
 .experience-skills svg { width: clamp(28px, 3vw, 36px); }
+
 @media (prefers-reduced-motion: no-preference) {
-  .experience-skills svg {
-    animation: experience-skill-glow 4s ease-in-out calc(var(--skill-index, 0) * 240ms) infinite;
+  .experience-map[data-experience-motion] .experience-entry {
+    opacity: 0;
+    transform: translateY(16px) scale(.99);
+    transition: opacity .55s ease, transform .65s cubic-bezier(.2, .7, .2, 1), border-color .24s ease, box-shadow .24s ease;
+    transition-delay: calc(var(--entry-index, 0) * 130ms);
+  }
+  .experience-map[data-experience-motion] .experience-skills li {
+    opacity: 0;
+    transform: translateY(9px) scale(.84);
+    transition: opacity .35s ease, transform .45s cubic-bezier(.2, .8, .2, 1);
+    transition-delay: calc(var(--entry-index, 0) * 130ms + .16s + var(--skill-index, 0) * 65ms);
+  }
+  .experience-map[data-experience-motion] .experience-stop[data-experience-visible] .experience-entry {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  .experience-map[data-experience-motion] .experience-stop[data-experience-visible] .experience-entry:hover {
+    border-color: color-mix(in srgb, var(--flight-accent) 36%, #163242);
+    box-shadow: 0 14px 32px #0004;
+    transform: translateY(-3px) scale(1);
+    transition-delay: 0s;
+  }
+  .experience-map[data-experience-motion] .experience-stop[data-experience-visible] .experience-skills li {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  .experience-map[data-experience-motion] .experience-stop[data-experience-visible] .experience-skills svg {
+    animation: experience-skill-glow 4.2s ease-in-out calc(var(--skill-index, 0) * 220ms) infinite;
   }
   @keyframes experience-skill-glow {
-    0%, 100% { opacity: .88; filter: drop-shadow(0 0 0 transparent); }
-    48% { opacity: 1; filter: drop-shadow(0 0 5px currentColor); }
+    0%, 100% { opacity: .92; filter: drop-shadow(0 0 0 transparent); }
+    50% { opacity: 1; filter: drop-shadow(0 0 4px currentColor); }
   }
 }
 @media (max-width: 760px) {
@@ -311,5 +297,4 @@
   .experience-skills { grid-column: 1; grid-row: auto; margin-top: 14px; }
   .experience-stop,
   .experience-stop:nth-child(even) { padding-left: 30px; }
-  .experience-map::before { inset-inline-start: 6px; }
 }

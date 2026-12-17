@@ -119,12 +119,17 @@ export function AboutStatement({ text }: { text: string }) {
     <p className="about-statement" data-text-reveal="copy" ref={statementRef}>
       <span className="sr-only">{text}</span>
       <span aria-hidden="true">
-        {text.split(" ").map((word, index) => (
-          <Fragment key={index}>
-            {index > 0 && " "}
-            <span className="statement-chunk">
-              {[...word].map((letter, offset) => <span className="statement-letter" key={offset}>{letter}</span>)}
-            </span>
+        {text.split("\n").map((line, lineIndex) => (
+          <Fragment key={`line-${lineIndex}`}>
+            {lineIndex > 0 && <br />}
+            {line.split(" ").map((word, wordIndex) => (
+              <Fragment key={`${lineIndex}-${wordIndex}`}>
+                {wordIndex > 0 && " "}
+                <span className="statement-chunk">
+                  {[...word].map((letter, offset) => <span className="statement-letter" key={offset}>{letter}</span>)}
+                </span>
+              </Fragment>
+            ))}
           </Fragment>
         ))}
       </span>

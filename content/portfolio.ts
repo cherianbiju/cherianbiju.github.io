@@ -49,7 +49,7 @@ export const projects: readonly Project[] = [
     color: "blue",
     description: "A full-stack inventory app with product management, stock-in and stock-out transactions, low-stock tracking, and searchable movement history. Built with React, JavaScript, Axios, Python, FastAPI, Pydantic, SQLAlchemy, and PostgreSQL.",
     image: { src: "/images/projects/stockpilot.svg", alt: "StockPilot inventory dashboard with stock levels and movement history", width: 960, height: 600 },
-    links: [{ label: "Source", href: "https://github.com/cherianbiju/stockpilot-inventory-system" }],
+    links: [{ label: "Demo", href: "https://stockpilot-inventory-system.vercel.app/" }, { label: "Source", href: "https://github.com/cherianbiju/stockpilot-inventory-system" }],
   },
 ];
 
@@ -59,14 +59,14 @@ export const experience = [
     title: "Data Science Intern",
     place: "Luminar Technolab",
     detail: "ML pipelines and RAG workflows",
-    skills: ["Python", "SQL", "RAG", "AWS", "ML", "Fine-tuning"],
+    skills: ["Python", "SQL", "RAG", "Docker", "AWS", "ML", "Fine-tuning"],
   },
   {
     period: "Sep 2025 – Nov 2025",
     title: "AI Developer Intern",
     place: "Zecser Business LLP",
     detail: "Medical RAG chatbot",
-    skills: ["Python", "RAG", "FastAPI", "Docker"],
+    skills: ["Python", "RAG", "FastAPI", "Docker", "PostgreSQL", "SQLAlchemy"],
   },
   {
     period: "2021 – 2025",

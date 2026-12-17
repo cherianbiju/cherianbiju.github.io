@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 import { experience } from "../../content/portfolio";
 import { experiencePath, experiencePathSize, experienceWaypoints } from "./experience-path";
@@ -14,6 +17,8 @@ const skillIcons = {
   FastAPI: { color: "#10b981", art: <><circle cx="12" cy="12" r="9.5" fill="currentColor" stroke="none" /><path d="m13.3 5.5-5 7h3.5l-1 6 5-8h-3.5z" fill="#031014" stroke="none" /></> },
   Docker: { color: "#60a5fa", art: <path d="M3 12h16c0 5-4 8-9 8s-7-3-7-8zm3 0V9h3v3m0 0V9h3v3m0 0V9h3v3m-6-3V6h3v3" /> },
   SQL: { color: "#2dd4bf", art: <><ellipse cx="12" cy="5.5" rx="7" ry="3" /><path d="M5 5.5v13c0 4 14 4 14 0v-13M5 12c0 4 14 4 14 0" /></> },
+  PostgreSQL: { color: "#60a5fa", art: <><ellipse cx="12" cy="5.5" rx="7" ry="3" /><path d="M5 5.5v13c0 4 14 4 14 0v-13M5 12c0 4 14 4 14 0" /></> },
+  SQLAlchemy: { color: "#f97316", art: <><path d="M4 7h5l3 5-3 5H4m16-10h-5l-3 5 3 5h5" /><path d="M9 12h6" /></> },
   RAG: { color: "#34d399", art: <path d="m3 7 9-4 9 4-9 4-9-4zm0 5 9 4 9-4m-18 5 9 4 9-4" /> },
   AWS: { color: "#38bdf8", art: <><path d="M6.5 14.5A4 4 0 0 1 7 6.6a5.2 5.2 0 0 1 10 1.4 3.5 3.5 0 0 1 .5 6.5Z" /><path d="M4.5 18.2q7.5 3.6 15 0m-2-1.4 2.2 1.2-1 2.2" /></> },
   ML: { color: "#10b981", art: <><circle cx="5.5" cy="7" r="2" /><circle cx="5.5" cy="17" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="18.5" cy="7" r="2" /><circle cx="18.5" cy="17" r="2" /><path d="m7.3 8.1 3 2.6m-3 5.2 3-2.6m3.4-2.6 3-2.6m-3 5.2 3 2.6" /></> },
@@ -23,8 +28,33 @@ const skillIcons = {
 };
 
 export function ExperienceRoute() {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    const map = section?.querySelector<HTMLElement>(".experience-map");
+    if (!map || !("IntersectionObserver" in window)) return;
+    if (!window.matchMedia("(prefers-reduced-motion: no-preference)").matches) return;
+
+    map.setAttribute("data-experience-motion", "");
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.setAttribute("data-experience-visible", "");
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: 0.2, rootMargin: "0px 0px -5% 0px" });
+
+    map.querySelectorAll<HTMLElement>(".experience-stop").forEach((stop) => observer.observe(stop));
+    return () => {
+      observer.disconnect();
+      map.removeAttribute("data-experience-motion");
+      map.querySelectorAll("[data-experience-visible]").forEach((stop) => stop.removeAttribute("data-experience-visible"));
+    };
+  }, []);
+
   return (
-    <section className="experience wrap" id="experience" aria-labelledby="experience-title">
+    <section ref={sectionRef} className="experience wrap" id="experience" aria-labelledby="experience-title">
       <header>
         <p className="section-label" data-text-reveal="copy">Work &amp; study</p>
         <SectionTitle id="experience-title" lines={[{ text: "Experience", accent: "." }]} />
@@ -56,9 +86,8 @@ export function ExperienceRoute() {
               className="experience-stop"
               data-flight-stop
               key={title}
-              style={{ "--stop-offset": 1 - experienceWaypoints[index].x / width } as CSSProperties}
+              style={{ "--stop-offset": 1 - experienceWaypoints[index].x / width, "--entry-index": index } as CSSProperties}
             >
-              <span className="experience-waypoint" aria-hidden="true" />
               <article className="experience-entry">
                 <p className="experience-period">{period}</p>
                 <h3 aria-label={title}>
