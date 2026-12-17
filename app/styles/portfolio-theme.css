@@ -1602,3 +1602,5 @@ body,
 @media (max-width: 520px) {
   .about-skills { grid-template-columns: repeat(4, 48px); gap: 40px 24px; }
 }
+
+.about-skill-swagger { --skill-hue: 150; --skill-saturation: 68%; --skill-base-lightness: 32%; }

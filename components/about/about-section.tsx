@@ -5,7 +5,7 @@ import { FaAws } from "react-icons/fa";
 import {
   siPython, siNumpy, siPandas, siScikitlearn, siPytorch, siTensorflow,
   siKeras, siLangchain, siLanggraph, siHuggingface, siFastapi,
-  siPostgresql, siSqlalchemy, siDocker, siGit, siGithub,
+  siPostgresql, siSqlalchemy, siDocker, siGit, siGithub, siSwagger,
 } from "simple-icons";
 import { SectionTitle } from "../shared/section-title";
 
@@ -23,6 +23,7 @@ const skills: Skill[] = [
   { name: "LangGraph", slug: "langgraph", icon: siLanggraph },
   { name: "Hugging Face", slug: "huggingface", icon: siHuggingface },
   { name: "FastAPI", slug: "fastapi", icon: siFastapi },
+  { name: "Swagger", slug: "swagger", icon: siSwagger },
   { name: "PostgreSQL", slug: "postgresql", icon: siPostgresql },
   { name: "SQLAlchemy", slug: "sqlalchemy", icon: siSqlalchemy },
   { name: "Docker", slug: "docker", icon: siDocker },

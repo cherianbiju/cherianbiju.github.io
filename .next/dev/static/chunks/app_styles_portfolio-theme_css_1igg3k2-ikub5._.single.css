@@ -3370,4 +3370,10 @@ body, .hero-shell, .sky-descent, .footer {
   }
 }
 
+.about-skill-swagger {
+  --skill-hue: 150;
+  --skill-saturation: 68%;
+  --skill-base-lightness: 32%;
+}
+
 /*# sourceMappingURL=app_styles_portfolio-theme_css_1igg3k2-ikub5._.single.css.map*/

@@ -326,6 +326,11 @@ const skills = [
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$simple$2d$icons$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["siFastapi"]
     },
     {
+        name: "Swagger",
+        slug: "swagger",
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$simple$2d$icons$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["siSwagger"]
+    },
+    {
         name: "PostgreSQL",
         slug: "postgresql",
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$simple$2d$icons$2f$index$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["siPostgresql"]
@@ -365,7 +370,7 @@ function SkillIcon({ skill }) {
             role: "img"
         }, void 0, false, {
             fileName: "[project]/components/about/about-section.tsx",
-            lineNumber: 37,
+            lineNumber: 38,
             columnNumber: 12
         }, this);
     }
@@ -382,12 +387,12 @@ function SkillIcon({ skill }) {
             d: skill.icon.path
         }, void 0, false, {
             fileName: "[project]/components/about/about-section.tsx",
-            lineNumber: 41,
+            lineNumber: 42,
             columnNumber: 22
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/about/about-section.tsx",
-        lineNumber: 40,
+        lineNumber: 41,
         columnNumber: 5
     }, this);
 }
@@ -408,12 +413,12 @@ function AboutSection() {
                     ]
                 }, void 0, false, {
                     fileName: "[project]/components/about/about-section.tsx",
-                    lineNumber: 50,
+                    lineNumber: 51,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/about/about-section.tsx",
-                lineNumber: 49,
+                lineNumber: 50,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -427,7 +432,7 @@ function AboutSection() {
                                 children: "I’m an AI/ML developer based in Kerala with eight months of hands-on industry experience through a Data Science internship. I work across the full path from raw data and model experiments to Python applications and APIs."
                             }, void 0, false, {
                                 fileName: "[project]/components/about/about-section.tsx",
-                                lineNumber: 54,
+                                lineNumber: 55,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -435,7 +440,7 @@ function AboutSection() {
                                 children: "At Luminar Technolab, I worked on end-to-end machine-learning pipelines, RAG workflows, and Transformer-based text classification. I handled data cleaning, exploratory analysis, feature engineering, model tuning, and evaluation, then built Streamlit apps to make model outputs easier to explore."
                             }, void 0, false, {
                                 fileName: "[project]/components/about/about-section.tsx",
-                                lineNumber: 57,
+                                lineNumber: 58,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -443,7 +448,7 @@ function AboutSection() {
                                 children: "In my projects, I built a document assistant with LangChain, FAISS, Gemini, semantic retrieval, and multi-turn follow-ups; benchmarked models for review-rating prediction; and created a Scrapy tool to structure classic-car listings. This experience helps me contribute across data preparation, model evaluation, RAG development, and API delivery—taking useful ideas from experiment to working service with FastAPI, Docker, and AWS."
                             }, void 0, false, {
                                 fileName: "[project]/components/about/about-section.tsx",
-                                lineNumber: 60,
+                                lineNumber: 61,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -453,7 +458,7 @@ function AboutSection() {
                                         children: "Skills"
                                     }, void 0, false, {
                                         fileName: "[project]/components/about/about-section.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 65,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -474,7 +479,7 @@ function AboutSection() {
                                                                 "aria-hidden": "true"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/about/about-section.tsx",
-                                                                lineNumber: 70,
+                                                                lineNumber: 71,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -484,12 +489,12 @@ function AboutSection() {
                                                                     skill: skill
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/about/about-section.tsx",
-                                                                    lineNumber: 71,
+                                                                    lineNumber: 72,
                                                                     columnNumber: 78
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/about/about-section.tsx",
-                                                                lineNumber: 71,
+                                                                lineNumber: 72,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -498,34 +503,34 @@ function AboutSection() {
                                                                 children: skill.name
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/about/about-section.tsx",
-                                                                lineNumber: 72,
+                                                                lineNumber: 73,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/about/about-section.tsx",
-                                                        lineNumber: 69,
+                                                        lineNumber: 70,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, skill.name, false, {
                                                     fileName: "[project]/components/about/about-section.tsx",
-                                                    lineNumber: 68,
+                                                    lineNumber: 69,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/components/about/about-section.tsx",
-                                            lineNumber: 66,
+                                            lineNumber: 67,
                                             columnNumber: 15
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/about/about-section.tsx",
-                                        lineNumber: 65,
+                                        lineNumber: 66,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/about/about-section.tsx",
-                                lineNumber: 63,
+                                lineNumber: 64,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -535,26 +540,26 @@ function AboutSection() {
                                         children: "B.Tech, Artificial Intelligence and Data Science"
                                     }, void 0, false, {
                                         fileName: "[project]/components/about/about-section.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 80,
                                         columnNumber: 42
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         children: "Viswajyothi College of Engineering and Technology · 2021–2025"
                                     }, void 0, false, {
                                         fileName: "[project]/components/about/about-section.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 80,
                                         columnNumber: 107
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/about/about-section.tsx",
-                                lineNumber: 79,
+                                lineNumber: 80,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/about/about-section.tsx",
-                        lineNumber: 53,
+                        lineNumber: 54,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -567,24 +572,24 @@ function AboutSection() {
                             unoptimized: true
                         }, void 0, false, {
                             fileName: "[project]/components/about/about-section.tsx",
-                            lineNumber: 82,
+                            lineNumber: 83,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/about/about-section.tsx",
-                        lineNumber: 81,
+                        lineNumber: 82,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/about/about-section.tsx",
-                lineNumber: 52,
+                lineNumber: 53,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/about/about-section.tsx",
-        lineNumber: 48,
+        lineNumber: 49,
         columnNumber: 5
     }, this);
 }
