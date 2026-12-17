@@ -4,6 +4,7 @@ import "./styles/globals.css";
 import "./styles/projects.css";
 import "./styles/sky.css";
 import "./styles/experience.css";
+import "./styles/portfolio-theme.css";
 
 export const metadata: Metadata = {
   title: "Cherian Biju — AI/ML, GenAI & Python Developer",

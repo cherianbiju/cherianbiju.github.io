@@ -121,6 +121,7 @@ footer[id] {
     radial-gradient(ellipse 68% 52% at 18% 68%, #0c4a6e77 0%, transparent 65%),
     linear-gradient(155deg, #03060a 0%, #071a29 52%, #052622 100%);
   position: relative;
+  overflow: clip;
 }
 
 .site-header {
@@ -396,14 +397,17 @@ footer[id] {
   grid-row: 2;
   justify-content: space-between;
   align-items: center;
+  gap: 14px;
   min-height: 88px;
   display: flex;
 }
 
 .hero-end p {
+  min-width: 0;
   font: 600 clamp(11px, 1.1vw, 16px)/1.2 var(--mono);
   text-transform: uppercase;
   letter-spacing: .05em;
+  flex: auto;
   align-items: center;
   gap: 10px;
   display: flex;
@@ -415,16 +419,19 @@ footer[id] {
 }
 
 .resume-download {
+  white-space: nowrap;
   color: #a7f3d0;
-  background: #061c1bbd;
+  background: linear-gradient(145deg, #0b2b25, #07151c);
   border: 1px solid #34d39988;
-  border-radius: 999px;
+  border-radius: 13px;
+  flex: none;
   justify-content: center;
   align-items: center;
   gap: 9px;
-  min-height: 46px;
-  padding: 0 17px;
-  font-size: 14px;
+  max-width: 100%;
+  min-height: 42px;
+  padding: 0 14px;
+  font-size: 13px;
   font-weight: 700;
   transition: background-color .2s, color .2s, transform .2s;
   display: inline-flex;
@@ -434,6 +441,7 @@ footer[id] {
 .resume-download svg {
   width: 17px;
   height: 17px;
+  color: var(--accent);
 }
 
 .resume-download:hover {
@@ -454,10 +462,14 @@ footer[id] {
   text-align: center;
   grid-template-columns: minmax(0, 1fr);
   place-items: center;
-  min-height: 700px;
-  padding-block: clamp(88px, 10vw, 160px);
+  min-height: 100svh;
+  padding-block: clamp(88px, 8vw, 124px) clamp(64px, 7vw, 104px);
   display: grid;
   position: relative;
+}
+
+section#about {
+  scroll-margin-top: 0;
 }
 
 .about-copy {
@@ -470,6 +482,10 @@ footer[id] {
   font-size: clamp(58px, 7vw, 108px);
   font-weight: 700;
   line-height: .92;
+}
+
+.about h2 {
+  font-size: clamp(52px, 6vw, 84px);
 }
 
 .about h2 .heading-accent {
@@ -490,9 +506,9 @@ footer[id] {
   text-wrap: pretty;
   max-width: 800px;
   margin-inline: auto;
-  font-size: clamp(24px, 3.1vw, 46px);
+  font-size: clamp(20px, 2.3vw, 34px);
   font-weight: 600;
-  line-height: 1.16;
+  line-height: 1.2;
 }
 
 .statement-chunk {
@@ -582,8 +598,15 @@ footer[id] {
   }
 }
 
+section#work {
+  scroll-margin-top: 0;
+}
+
 .work {
-  padding-block: clamp(66px, 8vw, 120px);
+  align-items: center;
+  min-height: 100svh;
+  padding-block: clamp(88px, 8vw, 112px) clamp(40px, 5vw, 64px);
+  display: grid;
 }
 
 .section-heading {
@@ -821,21 +844,33 @@ footer[id] {
   }
 
   .hero-end {
+    flex-wrap: wrap;
+    row-gap: 8px;
     min-height: 66px;
+    padding-block: 10px;
+  }
+
+  .hero-end p {
+    flex: 100%;
   }
 
   .resume-download {
     min-height: 44px;
+    margin-left: auto;
     padding-inline: 12px;
     font-size: 12px;
   }
 
   .about {
     min-height: 0;
-    padding-block: 82px 90px;
+    padding-block: 96px 90px;
   }
 
-  .about h2, .section-heading h2, .experience h2 {
+  .about h2 {
+    font-size: clamp(32px, 9vw, 52px);
+  }
+
+  .section-heading h2, .experience h2 {
     font-size: clamp(42px, 12.5vw, 70px);
   }
 

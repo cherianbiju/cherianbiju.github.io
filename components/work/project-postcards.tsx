@@ -86,6 +86,11 @@ export function ProjectPostcards({ projects }: { projects: readonly Project[] })
               <span className="postcard-paper">
                 <span className="postcard-picture">
                   <Image {...project.image} alt="" sizes={postcardSizes} />
+                  <span className="portfolio-overlay">
+                    <strong>{project.name}</strong>
+                    <span>{project.description}</span>
+                    <em>View details</em>
+                  </span>
                 </span>
                 <span className="postcard-caption">
                   <span className="postcard-category">{project.category}</span>

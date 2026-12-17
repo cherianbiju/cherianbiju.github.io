@@ -14,7 +14,7 @@ export function ContactFooter() {
       <div className="wrap">
         <div className="footer-content">
           <header className="footer-intro">
-            <SectionTitle id="contact-title" lines={[{ text: "Links and" }, { text: "contact", accent: ".", className: "footer-underline" }]} />
+            <SectionTitle id="contact-title" lines={[{ text: "Links and Contacts." }]} />
           </header>
           <nav className="footer-contact-grid" aria-label="Contact methods">
             <a className="contact-card" href={`mailto:${profile.email}`}>

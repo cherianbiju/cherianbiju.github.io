@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" fill="none">
+<rect width="960" height="600" rx="16" fill="#191919"/>
+<path d="M0 414h960v170a16 16 0 0 1-16 16H16A16 16 0 0 1 0 584V414Z" fill="#242424"/>
+<path d="M0 414h960" stroke="#3d3d3d" stroke-width="4"/>
+<path d="m172 390 54-100c13-24 36-39 63-42l228-23c38-4 75 12 100 41l64 76 81 32c25 10 42 33 42 60v43H144v-39c0-20 10-38 28-48Z" fill="#2196F3"/>
+<path d="m253 286-43 82 173-8v-99l-69 7c-27 3-50 9-61 18Zm155-27v98l244-10-52-61c-20-23-48-34-78-31l-114 4Z" fill="#d9e8f1"/>
+<path d="M145 442h656" stroke="#5eb6f6" stroke-width="10" stroke-linecap="round"/>
+<circle cx="270" cy="465" r="55" fill="#111" stroke="#bbb" stroke-width="12"/><circle cx="270" cy="465" r="20" fill="#777"/>
+<circle cx="690" cy="465" r="55" fill="#111" stroke="#bbb" stroke-width="12"/><circle cx="690" cy="465" r="20" fill="#777"/>
+<rect x="58" y="54" width="844" height="62" rx="12" fill="#202020" stroke="#3a3a3a"/>
+<circle cx="92" cy="85" r="10" fill="#2196F3"/><circle cx="124" cy="85" r="10" fill="#555"/><circle cx="156" cy="85" r="10" fill="#555"/>
+<text x="64" y="164" fill="#2196F3" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">WEB SCRAPING · DATA EXTRACTION</text>
+<text x="64" y="224" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="42" font-weight="700">Classic cars, structured.</text>
+<text x="64" y="564" fill="#b0b0b0" font-family="monospace" font-size="17">SCRAPY  /  XPATH  /  JSON + CSV</text>
+</svg>

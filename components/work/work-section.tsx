@@ -10,6 +10,11 @@ export function WorkSection() {
           <SectionTitle id="work-title" lines={[{ text: "Selected work", accent: "." }]} />
         </header>
         <ProjectPostcards projects={projects} />
+        <div className="work-stats" aria-label="Project experience">
+          <span><strong>3+</strong> RAG projects</span>
+          <span><strong>2+</strong> LLM fine-tuning projects</span>
+          <span><strong>10+</strong> projects worked on</span>
+        </div>
       </div>
     </section>
   );
